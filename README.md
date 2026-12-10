@@ -297,26 +297,6 @@ A detailed prompt can guide the model toward a closer visual resemblance, though
 
 ---
 
-# ADVANTAGES
-
-- Images can be created from natural-language descriptions.
-- No advanced drawing skills are required.
-- Prompts can be revised easily.
-- Different visual styles can be explored.
-- Multiple outputs can be generated and compared.
-- The technique is useful for concept design, presentations, creative media, and visual prototyping.
-
-# LIMITATIONS
-
-- Exact reproduction of a reference image is difficult using text alone.
-- Small details and object placement may vary.
-- Generated text and signs may be inaccurate.
-- Different models can interpret the same prompt differently.
-- Multiple iterations may be needed to obtain a close match.
-- Similarity should be evaluated by inspecting the actual generated image rather than assumed from the prompt.
-
----
-
 # DELIVERABLES
 
 1. Original Image 1 – Warm café interior.
