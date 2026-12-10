@@ -339,4 +339,4 @@ Two reference images—a warm café interior and an underwater coral reef—were
 The experiment demonstrates that prompt engineering plays an important role in text-to-image generation. By analyzing a reference image and progressively adding details about object placement, colors, lighting, perspective, texture, composition, and artistic style, the prompt becomes more precise and informative.
 
 Although detailed prompts can guide an image-generation model toward a closer visual resemblance, exact reproduction is not guaranteed. Comparing the actual generated outputs and refining the prompts based on observed differences is essential for achieving better results. This approach is useful in creative design, digital media, presentations, and visual prototyping.
-'''
+
